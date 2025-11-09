@@ -1,0 +1,187 @@
+1. What is a 2D array in JavaScript? How can you create one
+2D array is a 2 dimentional array it is basically array of array which contains rows and columns
+
+const arr = [
+    [1,2,3],
+    [4,5,6]
+]
+
+2. How do you access elements in a 2D array?
+we can access the elements in 2D array:
+const arr = [
+    [1,2,3],
+    [4,5,6]
+]
+console.log(arr[0][1])
+output: 2
+
+3. What are arrays of objects used for in JavaScript?
+array of object is when we store an objects in the array
+means if we want to store the user objects in an array we can do
+const arr = [{name:"rushi", age:"20"}, {name:"aman", age:"10"}]
+when we store multiple objects in an array it is called as arrray of objectt
+
+
+4. How can you find an object in an array based on a specific property value?
+we can use find() method on oject and give the condition to return that value based on the condition
+
+const users = [
+  { name: "Rushi", age: 20 },
+  { name: "Aman", age: 22 },
+];
+const result = users.find(user => user.name === "Aman");
+console.log(result);
+output: {name: "Aman", age: 22}
+
+5.What is the difference between for...of and for...in loops?
+for..of: loop is used to iterate over the keys of the objects it executes the block code
+once for each key in the object
+for(let num of number){
+    console.log(num)
+}
+
+for..in: loop is used to iterate over the array it executes the return function 
+for each element in the atleast once it is best when you want to perform operation on each element of the array
+for(let num of number){
+    console.log(num)
+}
+
+
+6.How can you add a new property to an existing object?
+
+let person = {name:"Rushi", age:"20"}
+person.gender = "male"
+console.log(person)
+output: {name:"Rushi", age:"20", gender:"male"}
+
+
+7.What does the map() function do in JavaScript?
+map function returns a new array by performing the function operation for each element in the 
+as it returns a new arrayy it does not modify the orig2inal array
+
+const arr = [1,2,3,4]
+const newArr = arr.map((x)=> x*2)
+console.log(newArr)
+output: [2,4,6,8]
+
+8. What is the purpose of the filter() function?
+filer function also returns a new array by filtering the data based on the given condition
+it return all the data that matches the given condition 
+we use filter when we want only the specific data based on the condition
+
+const arr = [1,2,3,4]
+const newArr = arr.filter((x)=> x % 2 == 0)
+console.log(newArr)
+output: [2,4]
+
+9. How is the reduce() method different from map() and filter()
+reduce method is used to reduce the entire array into a single value means we can use it 
+for multiplying, adding array elements and return a single value
+reduce method iterate over the array and return a single value it does not return a new array
+
+const arr = [1,2,3,4]
+const sum = arr.reduce((acc, curr)=> acc + curr , 0)
+console.log(sum)
+output: 10
+
+10. What is JSON and how is it related to JavaScript objects
+JSON stand for the javascript object notation its a data format that is used to store the data
+it is related to objects but this are just strings we can use JSON.stringify to covert object to json
+and JSON.parse to convert json to object
+
+11. How do you find the length of a string in JavaScript?
+javascript provides a built in property called length to find length of string
+var string = "Hello"
+var length = string.length
+console.log(length)
+
+12. What is the difference between slice(), substring(), and substr()?
+slice(): use to slice the elements from the array 
+substring():
+substr():
+
+13. How can you convert a string to an array?
+we can convert string into array using javascript inbuilt methos split()
+using split() we can split the string and add into array
+const string = "virat kohli"
+const arr = str.split(" ")
+console.log(arr)
+Output: ["virat", "kohli"]
+
+14. How do you check if a substring exists in a given string?
+we can use js inbuilt method called includes() it check if the passed string exist or includes
+in the string
+const string = "Hello Rushi"
+const substring = string.includes("Rushi")
+console.log(substring)
+output: true
+
+15. What does toUpperCase() and toLowerCase() do?
+let string = "Hello"
+
+const stringUpperCase = string.toUpperCase()
+console.log(stringUpperCase)
+output : HELLO 
+it makes the entire string in upper case
+
+const stringLowerCase = string.toLowerCase()
+console.log(stringLowerCase)
+output : hello 
+it makes the entire string in lower case
+
+
+16. Explain the concept of flags in problem-solving (e.g., using a variable to check if a
+condition is met).
+flags are basically variables that we used to track the given condition in the loop 
+
+let numbers = [1, 2, 3, 4, 5];
+let get = false
+for (let num of numbers) {
+  if (num == 3) {
+    get = true
+  }
+}
+console.log(get)
+output will be true as we flaged the condition 
+
+17. How can a flag variable help control loops or condition checks?
+flag variable can help us to stop the loops or take any action based on condition true or false
+let numbers = [1, 2, 3, 4, 5];
+let get = false
+for (let num of numbers) {
+  if (num == 3) {
+    get = true
+  }
+}
+console.log(get)
+as in the above example we are stoping the loop when if condition becomes true we are setting flag
+variable to true and we have added a break to stop the loop
+
+18. What is template literal and how is it useful for string formatting?
+template literals aare the string literals that are enclosed using ``
+template literals allows us to right string on mulipolee lines directly
+using template literalsn we can embedd javascript expressions and variables into the sting
+template literals allows us to right clean, powerful strings as compared to the quoted strings
+
+19. How can you remove whitespace from the beginning and end of a string?
+we can use js inbuilt method trim() to remove the white space from begining or end of the string
+
+const string = "  Hello Rushi    ";
+const noSpaceString = string.trim();
+console.log(noSpaceString)
+output: Hello Rushi
+
+
+20. Explain how to loop through an array of objects to display a particular property.
+we can use for..of loop
+const users = [
+  { name: "Rushi", age: 20 },
+  { name: "Aman", age: 23 },
+];
+
+for(let user of users) {
+  console.log(user.name)
+}
+
+output: Rushi 
+        Aman
